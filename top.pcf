@@ -1,0 +1,26 @@
+set_io nes_latch 28
+set_io nes_clock 38
+set_io nes_data  42
+
+
+# vga
+set_io M_clk   20
+
+set_io rgb[5] 37
+set_io rgb[4] 31
+set_io rgb[3] 35
+set_io rgb[2] 32
+set_io rgb[1] 27
+set_io rgb[0] 26
+set_io hsync 25
+set_io vsync 23
+
+
+# set_io leds[0] #right
+# set_io leds[1] #left
+# set_io leds[2] #down
+# set_io leds[3] #up
+# set_io leds[4] #start
+# set_io leds[5] #select
+# set_io leds[6] #B
+# set_io leds[7] #A
